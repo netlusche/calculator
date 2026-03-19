@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <section class="calculator" aria-label="Scientific calculator">
+      <section class="display-panel">
+        <div class="display" id="output" role="status" aria-live="polite" aria-atomic="true">0</div>
+      </section>
+
+      <section class="calculator__controls" aria-label="Calculator keypad">
+        <div class="keypad-panel keypad-panel--scientific">
+          <div class="key-grid key-grid--scientific">
+            <button class="key key--function" type="button" onclick="fordisplay('**')">x<sup>y</sup></button>
+            <button class="key key--function" type="button" onclick="exp3()">x<sup>3</sup></button>
+            <button class="key key--function" type="button" onclick="pi()">&pi;</button>
+            <button class="key key--function" type="button" onclick="log()">log</button>
+
+            <button class="key key--function" type="button" onclick="divx()">1/x</button>
+            <button class="key key--function" type="button" onclick="sin()">sin</button>
+            <button class="key key--function" type="button" onclick="cos()">cos</button>
+            <button class="key key--function" type="button" onclick="tan()">tan</button>
+
+            <button class="key key--function" type="button" onclick="sqrt()">√x</button>
+            <button class="key key--function" type="button" onclick="exp2()">x<sup>2</sup></button>
+            <button class="key key--function" type="button" onclick="fordisplay('(')">(</button>
+            <button class="key key--function" type="button" onclick="fordisplay(')')">)</button>
+          </div>
+        </div>
+
+        <div class="keypad-panel keypad-panel--core">
+          <div class="key-grid key-grid--core">
+            <button class="key key--utility" type="button" onclick="forclear()">C</button>
+            <button class="key key--utility" type="button" onclick="switchSign()">+/-</button>
+            <button class="key key--utility" type="button" onclick="perc()">%</button>
+            <button class="key key--operator" type="button" onclick="fordisplay('/')">÷</button>
+
+            <button class="key key--number" type="button" onclick="fordisplay('7')">7</button>
+            <button class="key key--number" type="button" onclick="fordisplay('8')">8</button>
+            <button class="key key--number" type="button" onclick="fordisplay('9')">9</button>
+            <button class="key key--operator" type="button" onclick="fordisplay('*')">×</button>
+
+            <button class="key key--number" type="button" onclick="fordisplay('4')">4</button>
+            <button class="key key--number" type="button" onclick="fordisplay('5')">5</button>
+            <button class="key key--number" type="button" onclick="fordisplay('6')">6</button>
+            <button class="key key--operator" type="button" onclick="fordisplay('-')">−</button>
+
+            <button class="key key--number" type="button" onclick="fordisplay('1')">1</button>
+            <button class="key key--number" type="button" onclick="fordisplay('2')">2</button>
+            <button class="key key--number" type="button" onclick="fordisplay('3')">3</button>
+            <button class="key key--operator" type="button" onclick="fordisplay('+')">+</button>
+
+            <button class="key key--number key--zero" type="button" onclick="fordisplay('0')">0</button>
+            <button class="key key--number" type="button" onclick="fordisplay('.')">.</button>
+            <button class="key key--equals" type="button" onclick="solve()">=</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
